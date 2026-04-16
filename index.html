@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <script src='main.js' type='module'></script>
+  <style>
+    body
+    {
+      background: linear-gradient(rgb(255, 80, 0), rgb(255, 140, 0), rgb(60, 0, 0));
+    }
+  </style>
+  <link rel='shortcut icon' href='data:image/x-icon;,' type='image/x-icon'>
+</head>
+<body>
+<label for="frequency" style="font-size: 20px; font-weight: 600; color: white;">Adjust Arc Frequency:</label>
+<input type="range" id="frequency" min="0.1" max="1.0" step="0.01" value="0.5">
+<label for="amplitude" style="font-size: 20px; margin-left: 50px; font-weight: 600; color: white">Adjust Arc Amplitude:</label>
+<input type="range" id="amplitude" min="0.2" max="1.2" step="0.01" value="0.6">
+<label for="particle_size" style="font-size: 20px; margin-left: 50px; font-weight: 600; color: white">Adjust Particle Size:</label>
+<input type="range" id="particle_size" min="0.01" max="0.15" step="0.01" value="0.04">
+<canvas></canvas>
+<p style="font-size: 20px; color: white">Source for smoke texture: <a href="https://textures.spriters-resource.com/nintendo_64/supermario64/asset/366853/">https://textures.spriters-resource.com/nintendo_64/supermario64/asset/366853/</a></p>
+<p style="font-size: 20px; color: white">Source for mario image: <a href="https://www.marioboards.com/threads/38871/">https://www.marioboards.com/threads/38871/</a></p>
+</body>
+</html>
